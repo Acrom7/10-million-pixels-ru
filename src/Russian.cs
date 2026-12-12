@@ -96,9 +96,44 @@ namespace PixelsRU {
             flag.name = "RU";
             return flag;
         }
+        // Steam can update only the language packs while leaving a patched assembly in place.
+        static bool SupportsMenu(SettingsManager menu) {
+            if (menu.cornerFlags == null || menu.cornerFlags.Length != 3 ||
+                menu.countryFlags == null || menu.countryFlags.Length != 3 ||
+                menu.languageDropdown == null || menu.languageDropdown.options.Count != 3) return false;
+            var locales = LocalizationSettings.AvailableLocales.Locales;
+            if (locales.Count != 3) return false;
+            var codes = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+            foreach (var locale in locales) codes.Add(locale.Identifier.Code);
+            if (!codes.SetEquals(new[]{"en", "ja", "zh-Hans"})) return false;
+            string data = Application.dataPath;
+            int count = 0;
+            foreach (var row in Read("addressables.tsv")) {
+                if (row[0].EndsWith(".bundle", StringComparison.OrdinalIgnoreCase)) count++;
+                using (var sha = SHA256.Create())
+                using (var file = File.OpenRead(Path.Combine(data, row[0]))) {
+                    string hash = BitConverter.ToString(sha.ComputeHash(file)).Replace("-", "");
+                    if (!String.Equals(hash, row[1], StringComparison.OrdinalIgnoreCase)) return false;
+                }
+            }
+            return Directory.GetFiles(Path.Combine(data, "StreamingAssets/aa/StandaloneWindows64"), "*.bundle").Length == count;
+        }
         public static void Init(SettingsManager menu) {
             LocalizationSettings.InitializationOperation.WaitForCompletion();
-            if (ru == null) Load();
+            // The locale lives across scenes. Once registered, every new menu needs the fourth flag.
+            if (ru == null) {
+                bool compatible = false;
+                try { compatible = SupportsMenu(menu); }
+                catch (IOException) { }
+                catch (UnauthorizedAccessException) { }
+                if (!compatible) {
+                    Debug.LogWarning("PixelsRU: unexpected language menu or changed localization files. Skipping Russian locale.");
+                    return;
+                }
+                Load();
+            } else if (menu.cornerFlags.Length == 4) {
+                return;
+            }
             var orig = (RectTransform)menu.cornerFlags[2];
             var tr = UnityEngine.Object.Instantiate(orig,orig.parent,false);
             tr.name = "Russian Button";
@@ -125,6 +160,7 @@ namespace PixelsRU {
             Apply(LocalizationSettings.SelectedLocale);
         }
         public static void Remember() {
+            if (ru == null) return;
             PlayerPrefs.SetString(Pref,LocalizationSettings.SelectedLocale.Identifier.Code);
             PlayerPrefs.Save();
         }
@@ -142,7 +178,7 @@ namespace PixelsRU {
         }
         public static bool PlaceIcons(StatsDialogueLocalization box, Locale locale) {
             if (!box) return true;
-            if (locale != ru) return false;
+            if (ru == null || locale != ru) return false;
             if (!MainMenuManager.inMainMenu) {
                 for (int i=0; i<box.icons.Length; i++) {
                     var icon = (RectTransform)box.icons[i];

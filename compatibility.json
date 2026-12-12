@@ -1,12 +1,69 @@
 {
   "app": 4738100,
-  "gameVersion": "1.0.1",
   "unity": "6000.0.23f1",
   "platform": "Windows x64",
-  "steamBuild": 27298438,
   "depot": 4738101,
-  "manifest": "2409799734226828715",
-  "original": "b9043c2f3fb4038cef23176476039be1503d3796b5bc68c3a91506668b4fe087",
-  "patched": "8130726661acb0d1453235fb4b53743cec4f78eb20ab5bd4474d661b4dbd89ab",
-  "catalog": "811fa10c3942dcdfa8afbc56bfe210d1fffa49fb36edaa74c6a05377d8b54e67"
+  "catalog": "811fa10c3942dcdfa8afbc56bfe210d1fffa49fb36edaa74c6a05377d8b54e67",
+  "shared": {
+    "StreamingAssets/aa/catalog.bin": "5c2e8cd6539bd0eafea13734f445297699853c18cedd58e3092248a0a3be7fde",
+    "StreamingAssets/aa/catalog.hash": "c5c2630a78df532bf6718fa7351b1f30a6d9720343063fb7c47eec9ce09fc004",
+    "Managed/mscorlib.dll": "aa9b71c0e3e17ef30a492374bd457fdec90ea85c55fa267f7dcae6261de52694",
+    "Managed/netstandard.dll": "6ae62e082dc494a2433984177f60ca4db5fae69b1f360a8b33754172b310b8c5",
+    "Managed/System.dll": "5504a52bcf6c71ac3694cbec6496b276c43f95a266ac153b63ef1092ea75385f",
+    "Managed/System.Core.dll": "1b7646e1b26374d7bba86863eb7d5f38595a0e1fea2c32a20a297b47d0950051",
+    "Managed/UnityEngine.dll": "c951cbde0d29802c0a60b06b0769cf886ef963ae21330c2e4a292c27fdb303c5",
+    "Managed/UnityEngine.CoreModule.dll": "2066c6ec07c873edbd66279555ccb1c81535ec7ae2b93f9d312671f0c9ed029a",
+    "Managed/UnityEngine.UI.dll": "73cfe9eaeba3384c3cb19998b963a9398e9767a850e93ffb91e897e552ca24c8",
+    "Managed/UnityEngine.UIModule.dll": "2ed302193a03e41d214eb2bba5237f66ecf6b370c7dedce81e97aa5f7f7c05e2",
+    "Managed/UnityEngine.UIElementsModule.dll": "70141be223151ca00daf6639c6feda532c489dc28f4c71be33c2f966c6702e1f",
+    "Managed/Unity.TextMeshPro.dll": "71f76cfc2e8c2aa803efcdb8622553dbf077169b252d1b58e8e478dd636cd9ac",
+    "Managed/Unity.Localization.dll": "ead3eb3017907729d8948c8723bd4c34c6a975faf268a57b593edd0e7bbef6aa",
+    "Managed/Unity.Addressables.dll": "ff9a8b44b935fd4c7f5d0b62725d979d56df11164c940f41759261b424c00f00",
+    "Managed/Unity.ResourceManager.dll": "e96a1c472f02d361411acca0c9bef0d4db14ec47785d2a5651c1b56caeacfc12",
+    "Managed/UnityEngine.TextRenderingModule.dll": "a81ca0502108ee82081902cb867c0163b329c6f1c778ce472155bbc88b766c6e",
+    "Managed/UnityEngine.TextCoreFontEngineModule.dll": "b8fca71066580153c54d5feae1ef2cb3da94cac8d40cb61a7748e7830f52a1d1",
+    "Managed/UnityEngine.TextCoreTextEngineModule.dll": "3af95acd24c5ba6177d5cf2a476f5f4288b4b3e3cf3d7c7970c419b9df9a6bae",
+    "Managed/UnityEngine.AudioModule.dll": "7965e684b5255b4520a91e10dac48e6930e538713879a6f72899fe94efb1d810",
+    "Managed/UnityEngine.Physics2DModule.dll": "29a035366ee719e512f427d5beb4faed4ddf63d64e07d0465ade55c889791f3e",
+    "Managed/UnityEngine.AnimationModule.dll": "2895cae13be83c758bd6eff66615e3cef90751693f34e2a59fc36e943a2a1d28",
+    "Managed/UnityEngine.ScreenCaptureModule.dll": "a864aff94b16fa76b36d87e335596ef80711741205b8e91f1b7295ff013d2eb4",
+    "Managed/UnityEngine.ImageConversionModule.dll": "43a5fe5e931bfe009693986f32cd8ed771e0f1d467753e79afd7db7b587e9ff9",
+    "Managed/UnityEngine.InputLegacyModule.dll": "01ad78e7064dfd9726869ba0b632facb88e8f96b5d4f7229c3a7ecd140ff1c2f",
+    "StreamingAssets/aa/StandaloneWindows64/9f49111808a92af1387bee251968e560_monoscripts_f171258d4f23b4d711b4a73fb37c8067.bundle": "dceeeb0686843b23fb0af5c44a28a968ad0deea65757a82f33c1a0b5ccfef17f",
+    "StreamingAssets/aa/StandaloneWindows64/localization-assets-shared_assets_all.bundle": "55a53772ef9cbe968165d10d759c93d79dc61016e1b9a6553dea5dea2a0cddd7",
+    "StreamingAssets/aa/StandaloneWindows64/localization-locales_assets_all.bundle": "887d0c54c624905ed5747fc7fa11437d075042974e66feab68e87333dcbd5f69",
+    "StreamingAssets/aa/StandaloneWindows64/localization-string-tables-chinese(simplified)(zh-hans)_assets_all.bundle": "346bf17bd9fdd700731c67dafda393da26818a214c7002e2f7a380d6e4251bc6",
+    "StreamingAssets/aa/StandaloneWindows64/localization-string-tables-english(en)_assets_all.bundle": "a2e7dcc6b956ffb7b36a228cbceb3b2ef615868623d405c27ebd6ead7d28f818",
+    "StreamingAssets/aa/StandaloneWindows64/localization-string-tables-japanese(ja)_assets_all.bundle": "7075c810dfbcfb0d528f3d0b745ffef64c2c567cb5f9f106a18c8af6234a608a"
+  },
+  "builds": [
+    {
+      "gameVersion": "1.0.1",
+      "steamBuild": 27298438,
+      "manifest": "2409799734226828715",
+      "original": "b9043c2f3fb4038cef23176476039be1503d3796b5bc68c3a91506668b4fe087",
+      "patched": "8130726661acb0d1453235fb4b53743cec4f78eb20ab5bd4474d661b4dbd89ab",
+      "files": {
+        "globalgamemanagers.assets": "ff00e2b7838e2f8c02ee750e31fa2c6961d07be9cc0b78ff281bff67b232a662",
+        "level0": "7512da12811f555ae65b807067f0858e5fe324ee2bafb078f89fa708ed6cca02",
+        "resources.assets": "377ef998bdf0c695558967e8f48a0d39b18c10a518bf2f3f058d4fe0ecdb222c",
+        "sharedassets0.assets": "b2eb1a7cc783f3caee89e0bf60a662e70f1148dc0d2bdbf5e10c282fc02ca827",
+        "StreamingAssets/aa/settings.json": "584ff8553ed95ad198ecc5f66a4be3c3ddff6fa617177d43076277b9b109be08"
+      }
+    },
+    {
+      "gameVersion": "1.0",
+      "steamBuild": 27293757,
+      "manifest": "4088465675143769227",
+      "original": "e3a94e1c85ff6ade899c9b90b5371210fc3b5eb88c00709f4c35d0e33905ff69",
+      "patched": "aa49c2946197263ce33e9bfa9dcb26faa9039edd748aa1e617550ab00a7054b2",
+      "files": {
+        "globalgamemanagers.assets": "f64ccd4202a71e4a96ce8ba812c3b3ea737c63a7ade91521790bc455eae6672e",
+        "level0": "b783d83ebee821a807222c9ab3b56f48a98d1e00be27801f82c4ac5867cfd428",
+        "resources.assets": "70cd2f09d916be99d7d79d4dd1035f3e7c7b329f853d3d331ad5cc6aa7ec5fc8",
+        "sharedassets0.assets": "f5011da1caa9823df33f67b011ca9a4ee31baded2b8fd3ab5121bdfec16049ce",
+        "StreamingAssets/aa/settings.json": "0e45b1b2e31de3a8b0833b5b81f8dd9555e4d7183035058b72bafbd4b78f9f22"
+      }
+    }
+  ]
 }

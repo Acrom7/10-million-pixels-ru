@@ -12,9 +12,6 @@ $meta = Get-Content -LiteralPath "$PSScriptRoot\compatibility.json" -Raw | Conve
 if ((Get-FileHash -LiteralPath "$catalogDir\catalog.json").Hash -ne $meta.catalog) {
     throw 'Catalog does not match the supported Steam build'
 }
-if ($meta.patched -notmatch '^[a-f0-9]{64}$' -or $meta.original -notmatch '^[a-f0-9]{64}$' -or $meta.steamBuild -notmatch '^\d+$') {
-    throw 'Invalid compatibility metadata'
-}
 $packageName = '10-Million-Pixels-RU'
 $bundle = "$outputDir\$packageName.zip"
 if (Test-Path -LiteralPath $bundle) { throw "Output already exists: $bundle" }
@@ -40,14 +37,10 @@ if (!(Test-Path -LiteralPath $cecil)) {
 if ((Get-FileHash -LiteralPath $cecil).Hash -ne 'C41BDB9FFD3C5F6E17D2382C1012D73703E035E3F1100245FDD4E08C8DC6EB5B') {
     throw 'Expected Mono.Cecil 0.11.6 net40'
 }
-$config = 'internal static class Build { public const string Original="' + $meta.original +
-          '", Patched="' + $meta.patched + '", Steam="' + $meta.steamBuild + '"; }'
-[IO.File]::WriteAllText("$workDir\Build.cs", $config)
-
 $csc = "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe"
 $exe = "$workDir\10MP-RU.exe"
-$flags = @('/target:exe','/platform:x64','/nologo','/optimize+','/codepage:65001','/reference:System.Windows.Forms.dll')
-& $csc $flags "/out:$exe" "/reference:$cecil" "/resource:$cecil,Mono.Cecil.dll" "/resource:$resourceDir\tables.tsv,tables.tsv" "/resource:$resourceDir\extra.tsv,extra.tsv" "/resource:$resourceDir\tokens,tokens" "/resource:$PSScriptRoot\src\Russian.cs,Russian.cs" "/resource:$PSScriptRoot\src\references.txt,references" "$PSScriptRoot\src\Installer.cs" "$PSScriptRoot\src\Patch.cs" "$workDir\Build.cs"
+$flags = @('/target:exe','/platform:x64','/nologo','/optimize+','/codepage:65001','/reference:System.Windows.Forms.dll','/reference:System.Web.Extensions.dll')
+& $csc $flags "/out:$exe" "/reference:$cecil" "/resource:$cecil,Mono.Cecil.dll" "/resource:$resourceDir\tables.tsv,tables.tsv" "/resource:$resourceDir\extra.tsv,extra.tsv" "/resource:$resourceDir\tokens,tokens" "/resource:$PSScriptRoot\src\Russian.cs,Russian.cs" "/resource:$PSScriptRoot\src\references.txt,references" "$PSScriptRoot\src\Installer.cs" "$PSScriptRoot\src\Patch.cs" "/resource:$PSScriptRoot\compatibility.json,compatibility.json" "$PSScriptRoot\src\Compatibility.cs"
 if ($LASTEXITCODE) { throw 'Installer compilation failed' }
 & $exe --check
 if ($LASTEXITCODE) { throw 'Installer self-test failed' }

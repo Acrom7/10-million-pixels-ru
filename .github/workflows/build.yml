@@ -21,6 +21,13 @@ jobs:
           persist-credentials: false
       - name: Validate translations and test edits
         run: python -m unittest discover -s tests -v
+      - name: Test game compatibility profiles
+        shell: powershell
+        run: |
+          $csc = "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe"
+          & $csc /nologo /reference:System.Web.Extensions.dll "/out:$env:RUNNER_TEMP\Profiles.exe" src\Compatibility.cs tests\Profiles.cs
+          if ($LASTEXITCODE) { throw 'Cannot compile compatibility tests' }
+          & "$env:RUNNER_TEMP\Profiles.exe" compatibility.json $env:RUNNER_TEMP
       - name: Build offline installer
         shell: powershell
         run: .\build.ps1 -Work "$env:RUNNER_TEMP\10mp-build" -Out "$PWD\dist"
@@ -55,5 +62,5 @@ jobs:
           sha256sum -c SHA256SUMS.txt
           gh release create "$TAG" --verify-tag \
             --title "10 Million Pixels · Русский перевод $TAG" \
-            --notes "Для Steam 1.0.1, сборка 27298438, Windows x64. Скачайте **10-Million-Pixels-RU.zip**, закройте игру, распакуйте архив и запустите **10MP-RU.exe**. Укажите папку с игрой. При повторном запуске можно восстановить оригинал. Игровых DLL в архиве нет. [Инструкция и ограничения](https://github.com/$GH_REPO/blob/$TAG/README.md) · [Изменения](https://github.com/$GH_REPO/blob/$TAG/CHANGELOG.md)." \
+            --notes "Проверено на Windows x64 в Steam 1.0 (27293757) и 1.0.1 (27298438). Скачайте **10-Million-Pixels-RU.zip**, закройте игру, распакуйте архив и запустите **10MP-RU.exe**. Укажите папку с игрой. При повторном запуске можно восстановить оригинал. Игровых DLL в архиве нет. [Инструкция и ограничения](https://github.com/$GH_REPO/blob/$TAG/README.md) · [Изменения](https://github.com/$GH_REPO/blob/$TAG/CHANGELOG.md)." \
             10-Million-Pixels-RU.zip SHA256SUMS.txt
