@@ -1,0 +1,59 @@
+name: Build
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 12
+    env:
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Validate translations and test edits
+        run: python -m unittest discover -s tests -v
+      - name: Build offline installer
+        shell: powershell
+        run: .\build.ps1 -Work "$env:RUNNER_TEMP\10mp-build" -Out "$PWD\dist"
+      - name: Verify ZIP contents and checksum
+        run: python tests/check_zip.py dist
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: windows-x64
+          path: |
+            dist/10-Million-Pixels-RU.zip
+            dist/SHA256SUMS.txt
+          if-no-files-found: error
+
+  release:
+    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: windows-x64
+      - name: Publish the verified Windows package
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]] || exit 1
+          sha256sum -c SHA256SUMS.txt
+          gh release create "$TAG" --verify-tag \
+            --title "10 Million Pixels · Русский перевод $TAG" \
+            --notes "Для Steam 1.0.1, сборка 27298438, Windows x64. Скачайте **10-Million-Pixels-RU.zip**, закройте игру, распакуйте архив и запустите **10MP-RU.exe**. Укажите папку с игрой. При повторном запуске можно восстановить оригинал. Игровых DLL в архиве нет. [Инструкция и ограничения](https://github.com/$GH_REPO/blob/$TAG/README.md) · [Изменения](https://github.com/$GH_REPO/blob/$TAG/CHANGELOG.md)." \
+            10-Million-Pixels-RU.zip SHA256SUMS.txt

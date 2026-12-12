@@ -1,0 +1,21 @@
+key	en	ru
+newBallHeader	New Ball	Новый шар
+damageHeader	Damage	Урон
+speedHeader	Speed	Скорость
+ballRecallHeader	Ball Recall	Возврат шаров
+piercingDamageHeader	Piercing damage	Урон пробоя
+poisonDamgeHeader	Poison damage	Урон яда
+poisonRateHeader	Poison rate	Частота яда
+poisonSpreadHeader	Poison spread	Заражение
+hitSpreadHeader	Hit spread	Доп. цели
+spreadDamageHeader	Spread damage	Урон по соседям
+lightningRateHeader	Lightning rate per second	Молний в секунду
+lightningDamageHeader	Lightning damage	Урон молнии
+recallDescription	Lets you return balls and shoot them for free	Бесплатный запуск возвращённых шаров
+pointsAvailable	Points available	Доступно очков
+recallCapacityHeader	Recall capacity	Запас шаров
+recallCooldownHeader	Recall cooldown	Откат возврата
+damageBoost	Damage Boost	Бонус к урону
+speedBoost	Speed Boost	Бонус к скорости
+boostDuration	Boost Duration	Время усиления
+levelRequirement	Level {0} required	Нужен ур. {0}

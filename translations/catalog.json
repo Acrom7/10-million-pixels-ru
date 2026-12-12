@@ -1,0 +1,2339 @@
+{
+  "groups": {
+    "MainMenuStrings": {
+      "guid": "fed2625ca405d5e4cbc6342b7cbf50b9",
+      "entries": {
+        "play": {
+          "id": "648596367519744",
+          "en": "Q25hAW4m/LdzuXJXRcu/Cv5/AB6iYEGoFKdxLCklxEI=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "settings": {
+          "id": "648919907741696",
+          "en": "dKiDoDe8In+RiRq2VKdT06mfMasGrltdK25ZSmkrQfg=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "credits": {
+          "id": "648962635116544",
+          "en": "KmskrShyIDReluuAIf4p1CsHhXZsjfZYgn5yUdotNtw=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "quit": {
+          "id": "649006453010432",
+          "en": "s+s3rLZrpLvo+xuiloFdrxlL6U9aX7UNqy+15KV7op4=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "demo": {
+          "id": "1385500029399040",
+          "en": "T/AGymuI51LwjLeIFxRQXOs9IHnupDKs/ajhWODR2C4=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "wishlist": {
+          "id": "2507928214351872",
+          "en": "kWDSF6To8QodowedQ6UUNF6wE0HYX727hx15AMHzpro=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "deleteSave": {
+          "id": "19940062642221056",
+          "en": "NdF5r+Zh2I7Lbxa/8Trpy8rrmPuX6wuBlC+iwEX14sk=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 27
+        },
+        "confirm": {
+          "id": "19940202144772096",
+          "en": "itt+38iP2JFqDtJnm2P1Kwrmmp8EK2VhtxDPL3v8SHs=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "newGame": {
+          "id": "19941733153812480",
+          "en": "KPkEQTilS5XxmLRQsrAq9Dkh8NUEUIhYdWU+ZEMRXzU=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "continue": {
+          "id": "19941771686883328",
+          "en": "MfvvFiWU3gG6sM1SXFH3Tee8sVBjAp+hpUss9ZRMgNg=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "saveSlot": {
+          "id": "19941804532477952",
+          "en": "2mSb47DQWaZZKyqI6JZfId6gO0GJVEzP9w1HifFQ9MU=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "slots": [
+            "{0}"
+          ],
+          "width_hint": 12
+        }
+      }
+    },
+    "FullClearStrings": {
+      "guid": "dabf4e68fff4e5343bb6a98fe7bead0f",
+      "entries": {
+        "thankYouForPlaying": {
+          "id": "105773445120",
+          "en": "a2KBbs9UJw0UmghBkig9dMup23psIVyM2gPWlwS3r4w=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 19
+        },
+        "pleaseConsiderWishlist": {
+          "id": "261864468480",
+          "en": "GgQQL8Cfa/uE1jNkjNzsrdXWJZZg6pGY5hVL46G0r30=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 28
+        },
+        "theFullGameIs": {
+          "id": "297386029056",
+          "en": "7/fEpp6Nh+539SY4XqbDhiea6i4eGun8ane+chmMocQ=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 62
+        },
+        "quitToMenu": {
+          "id": "6060670103552",
+          "en": "R/icWjhC6Fg7aKlYgoo5jp3wgNphuBQeM+O9PX3yvS0=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        }
+      }
+    },
+    "PauseMenuStrings": {
+      "guid": "0eaa2af6ca69ec44b82ede4d5043913b",
+      "entries": {
+        "continue": {
+          "id": "11586154496",
+          "en": "MfvvFiWU3gG6sM1SXFH3Tee8sVBjAp+hpUss9ZRMgNg=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "settings": {
+          "id": "47942381568",
+          "en": "dKiDoDe8In+RiRq2VKdT06mfMasGrltdK25ZSmkrQfg=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "saveGame": {
+          "id": "80183996416",
+          "en": "1k9iPYlvSd7VsK+sETJgoRb9LbuO5jjZSpsvgvQZinI=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "saveAndQuit": {
+          "id": "107400835072",
+          "en": "FNRwrLrzdiQgODfB0G23yKeVv0r2TTHKFmtCo3OcNa8=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 20
+        }
+      }
+    },
+    "EndStrings": {
+      "guid": "b666a10033629f94ca6cc20ca7e8d99b",
+      "entries": {
+        "pixelsDestroyed": {
+          "id": "298325553152",
+          "en": "mY5qqrHM+Zl0Ffn1FpwAcIWDqk3cWRLwW8yK+dCNI9k=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 19
+        },
+        "totalTime": {
+          "id": "369406423040",
+          "en": "9Ei97zdaH56CtJXTIo/Fwjoqz2uYb/zxLnQJTBSkvE0=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 13
+        },
+        "goldenPixelTime": {
+          "id": "432539086848",
+          "en": "BfrBthFUpC+6jGsUU/7Nf4l/nbIS13LzIWu5/tdGqYc=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 18
+        },
+        "totalBallsShot": {
+          "id": "621534425088",
+          "en": "MOgdC2DrKqgv4ccWhAZjY93K+6Drq9MsfKLRxAvX//I=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 16
+        }
+      }
+    },
+    "LoadingScreenStrings": {
+      "guid": "45c0a79f638f13848b7fc90919e237b9",
+      "entries": {
+        "loadingLevel": {
+          "id": "5798014976",
+          "en": "FA9IHNTvIv/4HRQqj7B9mDytnVuAs4TyP2qahPedKp4=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 18
+        }
+      }
+    },
+    "BallStatsDialogueStrings": {
+      "guid": "9ddcc10c30b7a464d843eadf284eba95",
+      "entries": {
+        "piercingBall": {
+          "id": "7576399872",
+          "en": "oKxHyTIuqoC8j1sf4EYAYA46vKTNU+OKr2MM73zks/g=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 15
+        },
+        "poisonBall": {
+          "id": "2787888246784",
+          "en": "GwBvL+DIIgbiBBTnQGtOEiJUpFRy+ledA4KRwCcjwLU=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 14
+        },
+        "directionalBall": {
+          "id": "11748448317440",
+          "en": "0tEaxeslOR7RTc+wK2P/mXNNBpoghfvlzdKduEeHxCQ=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "speedBall": {
+          "id": "11817151016960",
+          "en": "vkNBbvCboZwDfTD/JdIJJuE2YsENr68NZh5JWTZ6TgQ=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 16
+        },
+        "lightningBall": {
+          "id": "11878052311040",
+          "en": "LjlZ4bmUW67M9ZUMJiM70KcXn/wpScvnYN0wd0BqKvE=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "smashBall": {
+          "id": "11927125667840",
+          "en": "XB4VC59r/pqSnoJU320J6wSrQFBoIKEDiVBVLpvrLKU=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 13
+        },
+        "gravityBall": {
+          "id": "12227945345024",
+          "en": "G/7rOzn8QAa68/e/XU90htqeqqH5qULEzmk2XqQ11m8=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 21
+        },
+        "cost": {
+          "id": "7107434164224",
+          "en": "o80F6ETh+HxvhSEdPKSNWudS7L8QBbLD9QZbjkKmSao=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [
+            "<size=95%>",
+            "</size>"
+          ],
+          "width_hint": 26
+        },
+        "free": {
+          "id": "7135078821888",
+          "en": "rZXV+mUbqG2JI/4SONJKTxmIp1Ks/kJqxyrHwERxvBc=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "damage": {
+          "id": "2376691265536",
+          "en": "yDndyYZasQpeEljd+oHNTkUxk8FQWP1X5J/RtaZnRHI=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "speed": {
+          "id": "2376691265537",
+          "en": "ayNxejemMhqWbIbBcm95qZNsgLwBRBhR6cTQkuU6wnQ=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "piercingDamage": {
+          "id": "278340277022720",
+          "en": "pidwhPhJluUV2TQggMSWE1ZUVFPHUkWeL0AHfhT/pCw=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 14
+        },
+        "ballRecall": {
+          "id": "299953030606848",
+          "en": "sUY0Lyz8tPL4k6lEENBBNBNjRndZYQ0//QoO8g/dGvE=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "rightClick": {
+          "id": "300007351037952",
+          "en": "ZdO6K4AlZKJF/hEg4VADDcpO6yVpEHdOr+Nq0k7hcKU=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "ballsAvailable": {
+          "id": "300105304813568",
+          "en": "sQftYH809SqXpBqgUQtsi+GuuQ8B7fNRlPaytoY9Rdw=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "cooldown": {
+          "id": "300205087305728",
+          "en": "SM7ZYP9dVarpu2K8Cz73KgUEEPj/DNgidZNe4QqRMfc=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "poisonDamage": {
+          "id": "346079171620864",
+          "en": "MPc2G4MiS7C+ww5+voAFJKX8vd5jhSOTlfnFKUmPOLM=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "poisonRate": {
+          "id": "346148310528000",
+          "en": "QIe7qiexqXlVGkjEGDSAgOORc/SD9ejBV/jmR+DMBqA=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 14
+        },
+        "poisonSpread": {
+          "id": "346206753959936",
+          "en": "xwZg7Ky8OmzVTJkKnzFonIjM2OD1NImHMvCDoaqRQ0E=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "lightningRate": {
+          "id": "646959456497664",
+          "en": "WH1GH0UqQUApb8Tb0uSwXuWTC0f//FBQn0Ti6rEeo0Q=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 18
+        },
+        "hitSpread": {
+          "id": "652651538067456",
+          "en": "A3EFBS3kSxcuacH4cXpcCi2Kysw5HLMAv9f4QvGin10=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "spreadDamage": {
+          "id": "652709285244928",
+          "en": "XpbFSqGUIioT/q08X6JAt2Gs3ZN/GQk48WGIM1Whs9I=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 19
+        },
+        "bumperBall": {
+          "id": "2892313400881152",
+          "en": "gAZf4HoC54FwhhWl2rWLolc2minQfsjiuVh11HtyZ2E=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 15
+        }
+      }
+    },
+    "TutorialStrings": {
+      "guid": "a1b18d548694bd6409d1b0a89ad085f7",
+      "entries": {
+        "scrollToZoom": {
+          "id": "14840934400",
+          "en": "jEGiT3uOPl5mrWWvGb2vVTC0nx7i5XyhwGd4U4ToimY=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 18
+        },
+        "moveCamera": {
+          "id": "97972039680",
+          "en": "S+h9bd67XCKBvexFQhVrdd7SzXD2taeTWLvGthUQThQ=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 36
+        }
+      }
+    },
+    "AbilityStrings": {
+      "guid": "bd86b3b705a6a01429d2133d048da9e3",
+      "entries": {
+        "piercingAbility": {
+          "id": "18460618752",
+          "en": "luO8w7wDB2gKMRUHWR0ozhaUijAaDeYyJYiNnSxo4Zc=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "poisonAbility": {
+          "id": "53839572992",
+          "en": "1aeLmW/mQKP5GB1x2ocrnftju60NKC7f8KEuTjIHS24=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "smashAbility": {
+          "id": "105370791936",
+          "en": "/7RRAhd6PSDUxdSyFz7SMtfRDtEY7BR2YSmx8iSnm6E=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "lightningAbility": {
+          "id": "168218243072",
+          "en": "QeaPLNs4BruJnLLzw9gKIXHzfIW2Do5IZ0IjTk5fVzg=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "directionalAbility": {
+          "id": "200963174400",
+          "en": "nEY/ZjWgFDvl0hw51CPuqBGob5r9XbPRMkhLjescBFs=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 14
+        },
+        "speedAbility": {
+          "id": "244621684736",
+          "en": "w3L+6bRWa4Wlkq5umOVx85KcjiYs8v7/esumOmWlDxQ=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "gravityAbility": {
+          "id": "344790052864",
+          "en": "GWAtI2Z8+T01KIEuex7sna6vnUWcnNoaqU6rjJzffMw=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "dragndrop": {
+          "id": "3321539333632000",
+          "en": "hDhitV1m1ZcLcIMDQDxDpvc64UEBhEBiVkyKEI6o+nM=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 16
+        },
+        "abilityMerge1": {
+          "id": "3321931123568640",
+          "en": "PTmY+0Hc+CnREa7XizmR5PoIyvC5HXtki7R2hZAq8pQ=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 19
+        },
+        "tier1": {
+          "id": "4097367038406656",
+          "en": "Ln/MG1pZvSUIZTlVtgeBCON9WkGEmZGo2nvnZHqSxrY=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "tier2": {
+          "id": "4097407920287744",
+          "en": "U91XqlQWoe/niDNs/xxRS4sj0LewhZBSvLjfMvVwHZ4=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "tier3": {
+          "id": "4097434029830144",
+          "en": "1jZOrT19xWKbjJkN6k6vdazr52mWlvaX2u6w+/gR4F4=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "abilityMerge2": {
+          "id": "4381635601936384",
+          "en": "zkuSqwHV7WoNwZYi0o6b+SowQlGCvWK3PgJ2kolwoVg=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 20
+        },
+        "abilityMerge3": {
+          "id": "4381693407834112",
+          "en": "zl6Ia4cdN1dtm2x/wIlbR3urzVAGLFogJ5JJjMk8Zc0=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 21
+        }
+      }
+    },
+    "PreludeStrings": {
+      "guid": "2489946faf6993c44976c13d90ca3462",
+      "entries": {
+        "pixels": {
+          "id": "9673551872",
+          "en": "nKtEY1tlPZYQp5MpkT7AhyT2ciyqd5kEP4Q1eDRv/RM=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "goldenPixel": {
+          "id": "81295486976",
+          "en": "OqaPcPLxjF6pSIe94sjTs/NFqjM9I8SDyfUGL5lI1Wc=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 18
+        },
+        "find": {
+          "id": "146982481920",
+          "en": "d4bmDkXWW+C4caJbukqyhTLyV92kChVOZzMm11qGYyI=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [
+            "<size=84%>",
+            "</size>"
+          ],
+          "width_hint": 28
+        },
+        "theGoldenPixel": {
+          "id": "184689274880",
+          "en": "oLNJpAwlUZ+OSEFJhPYn+vNXCBiGnXCFl9xgOVHqvfw=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 18
+        }
+      }
+    },
+    "ColorStrings": {
+      "guid": "f557f63b713f0294ba20ce3968d66c5f",
+      "entries": {
+        "orange": {
+          "id": "126921125888",
+          "en": "eOd3G4tG4R3bNLpIiH4TMFJSFfltlHeJgNEYbm8J9rQ=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "green": {
+          "id": "346115452928",
+          "en": "1IbfvV+1eDQLzL3QpmJSfqs4VQZI1fRFF+WscbiCRwM=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "red": {
+          "id": "370555662336",
+          "en": "uhnpw9X0mILdqv7U8oaoqBSRFQQm0yEXknDifnSokJc=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "yellow": {
+          "id": "387198660608",
+          "en": "Gd2D8RdSW5MfzNr+gIqqaTmveS7lSfNZ7/E/rA1iL10=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "blue": {
+          "id": "416676229120",
+          "en": "7H1WoBYHAB5kATZkF8Xi6wD/oN8Xyhqagx4LMsjxG/c=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "pink": {
+          "id": "436834054144",
+          "en": "vTjtdzJAKxqTJhkWxZBgFs3M0algCzhkIIJG9qMpm9A=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "gray": {
+          "id": "461844688896",
+          "en": "DVrdo83M+Te9nJ5myAAPmNnQqR58OhZuLf3JE4aRHNI=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "purple": {
+          "id": "1773230215311360",
+          "en": "fUZfubkxSEa3JpgBdpHnVq8F4KVI40ejt8VMpbhScN4=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        }
+      }
+    },
+    "GoldenStrings": {
+      "guid": "e8de85bac58d27647812f29477da2b18",
+      "entries": {
+        "goldenBall": {
+          "id": "8192962560",
+          "en": "IjNcNG3ls+T4dxKM3TNj11NJKF1BMYvQT0snMYFEKkg=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 13
+        },
+        "balls": {
+          "id": "73208868864",
+          "en": "koqlmNX2J2GdL/VPht5XPMWiOxSDHlf7dXsB44+cVtc=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "goldenBallDesc": {
+          "id": "109099528192",
+          "en": "ppPKOPTrKAj5VgHYkHxT7HOUkYjyf3q0lkeWqsYmnRg=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 80
+        },
+        "youFound": {
+          "id": "465585877463040",
+          "en": "zS8Wn6y/PDjoeiibI0aPbIDSfBut1u8uOVZ0SR+bJBo=",
+          "left": 0,
+          "right": 0,
+          "breaks": 1,
+          "tags": [],
+          "width_hint": 30
+        },
+        "butThereAreLeft": {
+          "id": "465745114214400",
+          "en": "ndbQ1RxBMu15ho46fJXzN9UzSdGQdwPzYZTZHhwUR2w=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "slots": [
+            "{0}"
+          ],
+          "width_hint": 30
+        },
+        "pixelsLeft": {
+          "id": "469016507756544",
+          "en": "sB936MNHLTNluhklhPqijp+A2SKOTKZkTHJCI6xR6aY=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 21
+        },
+        "keepMining": {
+          "id": "472782879502336",
+          "en": "4aTykVfDrH2zrId8Ae8M0sRtXsLwwteCjJvC7kldi44=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "silverBall": {
+          "id": "8357115917152256",
+          "en": "xaUws+bf7yHGGedef1oDQAbTc1KN0nzQesdn1wSdbKc=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 16
+        },
+        "silverBallDesc": {
+          "id": "8357176369655808",
+          "en": "HbyvbXZ+sjgbBIIxZ34+mhhrsny0eZEzp9If4cM73+w=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 40
+        },
+        "silverFound": {
+          "id": "8358035732213760",
+          "en": "pWgJ/3L15IXRiFnVPHegCuVnACXFY2cSRp/OD43NHsA=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "silverPixelCollected": {
+          "id": "13436144399593472",
+          "en": "rlN7sKOXMdWvQ5MfzsUVBg78vtk48ZbM+gtJ0wdRX2g=",
+          "left": 0,
+          "right": 0,
+          "breaks": 1,
+          "tags": [],
+          "width_hint": 33
+        },
+        "plusGoldenBall": {
+          "id": "13436276851519488",
+          "en": "dvT9EWvJE8IoWIOYDsYBpWBTtUwWXnR3vamUAFAe2Zg=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 16
+        },
+        "plusSilverPoint": {
+          "id": "13436306870153216",
+          "en": "B+U7eOX5ja/5lCU1N2HRPMVx0/Pc9VcyKT5tbF6H+44=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 21
+        },
+        "plusGoldenPoint": {
+          "id": "15225384129179648",
+          "en": "HaI8RNZDj9ghimMzafyTOOMzoqA7Xr1J7Z4eFVX1EVI=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 18
+        },
+        "foundAt": {
+          "id": "15225522654457856",
+          "en": "ptLStdX7HYqmZB6rMmTMPMnLPrsoC7g3LspJCWgokGI=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 15
+        },
+        "pixelsMined": {
+          "id": "15225573334233088",
+          "en": "zUaamn/e9jipAvjLL4F2g+80Ox+BQVMyRD04Uacs3V8=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 19
+        },
+        "pixelsLeftCollectionScreen": {
+          "id": "15225835209797632",
+          "en": "DJ3Ut6k6QQhntFMpbYm/RVdkgc7H/MU2Piru5VuXkss=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        }
+      }
+    },
+    "CreditsStrings": {
+      "guid": "ce0396056dbcf9b4e9e4f01d3a016ae7",
+      "entries": {
+        "madeBy": {
+          "id": "6389411840",
+          "en": "stsLFGdsfXSJpGTspyKT/OkjXPv5GtpxntmCBm7ELGM=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "programmingArt": {
+          "id": "50492518400",
+          "en": "TpINcdXZhY1BognDML2mK9ohovU9pgLJxO6eQJgPE44=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 15
+        },
+        "music": {
+          "id": "123314024448",
+          "en": "brALSyYUoUTUHM33CQF6Z1lT+uLfbP1rOXvZ5NhwhGE=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "sound": {
+          "id": "169245847552",
+          "en": "RhJOAjYDQg+GcFJuPrmmA5NeiRbLjgQo6oS75C2F0pc=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "software": {
+          "id": "203093880832",
+          "en": "SKSm0Y77Tsj7R1TSgVF9LNuzzuyjad6/oZWkgYNcVbE=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "specialThanks": {
+          "id": "332437827584",
+          "en": "U6bue+CdCWXcb85Y67o2r16+2iLfcZ4ubXfw2AbKqKg=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 24
+        },
+        "trailerAnnouncement": {
+          "id": "15861758733758464",
+          "en": "bheef6EpaUvaenDUC7gB6w8NdZB+klx0bdLIjkK4mF0=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "trailerReleaseDate": {
+          "id": "15861863285174272",
+          "en": "ark2o9Na3Lj12r7oxWhdj8qYFZodUtiDHD4IB+KGNqE=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 26
+        },
+        "trailerLaunch": {
+          "id": "15861933812396032",
+          "en": "zxJf1+ZT0av4pACxc0ZI5pAJZLfvsRAdivfav+vyZG4=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 19
+        }
+      }
+    },
+    "SkillTreeStrings": {
+      "guid": "c2d421d499fa06c47bfbd94bfa9e2157",
+      "entries": {
+        "newBallHeader": {
+          "id": "24110346240",
+          "en": "s6A2x0yoGEUfA8DzWDLXSoTzg04/DSn9Yeh4BtGjCW0=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "damageHeader": {
+          "id": "72831381504",
+          "en": "DIdPWBpFNPFfHtEsSpyEcjtkflGgOFqpLqJwaRy3ayk=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "speedHeader": {
+          "id": "109795782656",
+          "en": "w3L+6bRWa4Wlkq5umOVx85KcjiYs8v7/esumOmWlDxQ=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "ballRecallHeader": {
+          "id": "150157570048",
+          "en": "sUY0Lyz8tPL4k6lEENBBNBNjRndZYQ0//QoO8g/dGvE=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 15
+        },
+        "piercingDamageHeader": {
+          "id": "272547360768",
+          "en": "SBS9LNgdtt4rSaltysPsYInp+Xypot6Kg+dz3iSl+VU=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 13
+        },
+        "poisonDamgeHeader": {
+          "id": "457423892480",
+          "en": "3vm0xX/8WUrPh1mtECrH2iRoDnRKHDFSg9++aKfbdyw=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "poisonRateHeader": {
+          "id": "510301483008",
+          "en": "w1u9U4bEXC0mOVhhBbHFb3Ue+3IMBHlfEhlD/G7J9ds=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 13
+        },
+        "poisonSpreadHeader": {
+          "id": "565074898944",
+          "en": "9px8O7HqILdew8O9rd8VNVK9X3SGtQ9YMSo+hfF5sqc=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "hitSpreadHeader": {
+          "id": "672964980736",
+          "en": "vi7RT+Z1xf1nPyK7v8TfzecoPPQxhHLtGwciCAJ2PUk=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "spreadDamageHeader": {
+          "id": "729114128384",
+          "en": "WYrsmXaDZyWlwMnGFczRnOpf0EQoTXXWwayQkVc7/gk=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 18
+        },
+        "lightningRateHeader": {
+          "id": "789193338880",
+          "en": "yPtve9srVQCYC/CORb1+5039LBIDLABNnOPaEuHLuTQ=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 19
+        },
+        "lightningDamageHeader": {
+          "id": "919644581888",
+          "en": "zT/mGlYuOM/zggdNdwqqBuimuVhRVL5S2UkgrqdDXQ8=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 13
+        },
+        "recallDescription": {
+          "id": "57515816955904",
+          "en": "p/+b59Fc83QpJwZ00b4uM9LUL2AZjOtGjymq4LXt0XI=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 43
+        },
+        "pointsAvailable": {
+          "id": "87359204274176",
+          "en": "57+u28EhIpj56EmKnS7IP6GRYra7HjLUbVLK+DIB9bc=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 16
+        },
+        "recallCapacityHeader": {
+          "id": "1792648513236992",
+          "en": "ATpt58Zob7KCM4MQdFd3VHlTn7D/g7koDgau24M/bnY=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 13
+        },
+        "recallCooldownHeader": {
+          "id": "1792655081517056",
+          "en": "00Bx8MseCthUh06SYEOkgw+f52dmdZftEz1VL4ALzXU=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 16
+        },
+        "damageBoost": {
+          "id": "2618498871635968",
+          "en": "3gjbym0xVDdFuO27DJojIvbXjgGIkiA8za2kgFTKwpY=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 15
+        },
+        "speedBoost": {
+          "id": "2618595164467200",
+          "en": "qZ/H1oYvnOHZlGvp/Dn92nYZtfb4BNWEAskaOGz+05M=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 19
+        },
+        "boostDuration": {
+          "id": "2860876769439744",
+          "en": "9CZMfG51jibXkygKw+2KBzb7hGap1IzUDYQtHFnP4gE=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 16
+        },
+        "levelRequirement": {
+          "id": "7933158772617216",
+          "en": "tbS788AD8a/IT5nQ3ktsNj6z/7M1x4pnVCRB9tUmqbc=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "slots": [
+            "{0}"
+          ],
+          "width_hint": 15
+        }
+      }
+    },
+    "SettingsStrings": {
+      "guid": "bf17ca7080c0f204bb7916dc9c01ac7e",
+      "entries": {
+        "settingsTitle": {
+          "id": "150618943488",
+          "en": "dKiDoDe8In+RiRq2VKdT06mfMasGrltdK25ZSmkrQfg=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "masterVolume": {
+          "id": "307733377024",
+          "en": "aCN3rTC3f1ftVZ0aYazysD+2HSFMgARlq9s3NOhGRso=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 18
+        },
+        "effectsVolume": {
+          "id": "981028220928",
+          "en": "GOAj/n7nlGCvBtBOlcZ5RUQp7gOm999wHI66fiWt4bc=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "musicVolume": {
+          "id": "1045163323392",
+          "en": "s/hIwqCaqe2u68Tr1gGDmyd3QDmRqjZjh9fBPOoZRbM=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "uiVolume": {
+          "id": "1158656995328",
+          "en": "q6YyhIbPNi1WUw64IM7QEOErf9lAEfAtaEhf+FyZ2/I=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "streamerSafe": {
+          "id": "1198733570048",
+          "en": "taX762bOC4VRlYjB9w65u5X1hlDC82yYRTHEbALcD38=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 39
+        },
+        "resolution": {
+          "id": "1316950028288",
+          "en": "1AVfr6N5T6iLHonnDBZ9WpV1BnoUQqbZTpUg1lpXU3g=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "displayMode": {
+          "id": "1371241099264",
+          "en": "jOMYuruY1AX7cgqRXjwnMa+VgJUGdI/TKLcGKPzHSEU=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 14
+        },
+        "fpsLimit": {
+          "id": "1430569529344",
+          "en": "3MXVzuAU8jSa6hNOUMZVDtyLpYk9ysWgCXeJ0xvhPKo=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "vsync": {
+          "id": "1518364700672",
+          "en": "I3mCAACITSWOe40tu4gkOYXDIHfRZjHpzrXqD0sfNGI=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 14
+        },
+        "resetProgress": {
+          "id": "1559041060864",
+          "en": "VP4YtKswTRQz3NQOXZVA3VAdtlFkkoufZ4Xl3afXzLQ=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 20
+        },
+        "areYouSure": {
+          "id": "1650736934912",
+          "en": "8HYsTzv81pXjLn/NCH3CpgvCbNoQi0/ApkNEWzlxaMc=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 13
+        },
+        "resetDescription": {
+          "id": "2003461124096",
+          "en": "0KDeIarAyDPkl+qOHwCC726sN7WJ3lZ1Dbp6OgCDTYU=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 61
+        },
+        "resetConfirm": {
+          "id": "2150932852736",
+          "en": "mvjctfuIcvNNxCHfSlbIaJpEKbx8DD4PqnR5VoD1nmk=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "back": {
+          "id": "2206012452864",
+          "en": "dpAPG/0WyNTdPSXm9GY41xZa7iOIPM6mv+BxxRRCF2k=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "recommended": {
+          "id": "298305851928576",
+          "en": "1wYE6EMEYTcoSbvRI9hXceEUI4cKUH6PpGUKfppaUO8=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 15
+        },
+        "buildVersion": {
+          "id": "298404673925120",
+          "en": "XKTzhQzMMxqviiV9YIblJqO0KmPhjLEdAghHmFsx0Yg=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "unlimited": {
+          "id": "305241448165376",
+          "en": "Ed3hfWw+IJjhOBDxm+7bg6EPtwNYU9saBU3ezwZ5uZ8=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "on": {
+          "id": "306153432461312",
+          "en": "EwARdWElMTxy8sq3MNtDR+KEFSbSNqicsl84eJ+kkik=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "off": {
+          "id": "306205076926464",
+          "en": "ynmBtG7PLBeHttdtgdn9f6DKlYQuL8wqRShpiRqTNNE=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "fullscreen": {
+          "id": "306231752699904",
+          "en": "xGHbsrq32LxkwDIj6tVXZs9PiXhWV5pxYuDjhCSdg/w=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 15
+        },
+        "windowed": {
+          "id": "306273939009536",
+          "en": "PyZgOidI/tPaipod3ehtoTvEHLB/Y4lIbLo0ty6bjEQ=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "language": {
+          "id": "1389303453626368",
+          "en": "pP5lJk7327ONEEsegeszUPMULz0W8yvew5sdm0LBuNE=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        }
+      }
+    },
+    "GoldenTreeStrings": {
+      "guid": "c5639b2346f21b843ae6b861fbd79460",
+      "entries": {
+        "silverPointsAvailable": {
+          "id": "14689939456",
+          "en": "786EGJcHI0Fawh/sgiLx3sv1ubejGfQkWc69n5Mvy68=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 18
+        },
+        "abilityMergeHeader": {
+          "id": "641440247361536",
+          "en": "WwHn3zYWX5g3p6wlvsMAx+iibHLGqrLZmAaz4yncIeo=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 16
+        },
+        "abilityMergeDesc": {
+          "id": "642285487697920",
+          "en": "Kr+2ZpOJqQIvXeAg0kbddcky3sD/ApMuaq4w6f6buMo=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 36
+        },
+        "newBallHeader": {
+          "id": "643225326366720",
+          "en": "s6A2x0yoGEUfA8DzWDLXSoTzg04/DSn9Yeh4BtGjCW0=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "mergeBallSub": {
+          "id": "643586703405056",
+          "en": "GsOCpMTThyf1kifPeTAl01+PiSN3ySqST1P7owzxvbE=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 15
+        },
+        "mergeBallDesc": {
+          "id": "648417912467456",
+          "en": "kTCfAEhNtYVSO+t9kZJgiHLAm43PlrU0SJ3zgCT45Ds=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 38
+        },
+        "silverPiercingHeader": {
+          "id": "3190756153405440",
+          "en": "RvdcyUH4jg+fqEX2L6XxVFXRTxqbPUJ/Z9ZZLvi3DX8=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 20
+        },
+        "silverPiercingDesc": {
+          "id": "3190831550214144",
+          "en": "Qvuo2zKVCddWyFrG5VnOSVW3ct7blPoHMCWUjZ+D1bc=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 38
+        },
+        "piercingHitsHeader": {
+          "id": "3191011292917760",
+          "en": "bmHKr+WQzKcOMcfyyV5VzJsCaRTLgo0MXLFsh4YtR3Y=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 16
+        },
+        "firstGoldenHeader": {
+          "id": "3192600867024896",
+          "en": "TKmf3TYwt0nw6CrG0UogJNGOl96K3g0qsU81QGW7YxQ=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 15
+        },
+        "firstGoldenDesc": {
+          "id": "3192674099572736",
+          "en": "yJZ0ZQvwHZCzTs07wCpg8Rmvt5RYpLDFNA3fy2Znjj0=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 32
+        },
+        "firstGoldenReq": {
+          "id": "3192846326083584",
+          "en": "LhVrXdX3AifFahgewp/TKbxzQm7eObbf8nr3s3flCTY=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 27
+        },
+        "goldenCursorHeader": {
+          "id": "3246901731700736",
+          "en": "S1wcQnW3GX1rqseT8lrFSJ7RWZuH748fcsDb7MTVCac=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 13
+        },
+        "goldenCursorDesc": {
+          "id": "3247013870612480",
+          "en": "YYbKe988ZpjdfOPI/ZHEvgSuEUeT7kGrqpYKooVgFrw=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 38
+        },
+        "goldenBallGravityHeader": {
+          "id": "3247173887504384",
+          "en": "t9HRlrCVXJ47YXEJ2D4UrWFIR+Se/8QDgl5/Nvoor4Q=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "goldenBallGravityDesc": {
+          "id": "3247437495316480",
+          "en": "pD8AETdr3GhfKS/Iun99AK4+IFkCf/pT5yopVoucD5o=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 37
+        },
+        "goldenSizeHeader": {
+          "id": "3247745453699072",
+          "en": "oHR3cQM4nwdnJlvQNOA/VvVKfptBaKhVRbdnEXeluH0=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 24
+        },
+        "goldenBallHitsHeader": {
+          "id": "3247899594371072",
+          "en": "lT9xYS3uSGUdZlG69esp0Of4sy665yg5SfUnPGC48eY=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 22
+        },
+        "recallBurstHeader": {
+          "id": "3545654690754560",
+          "en": "Kxn5T+VbFsAFlAe9r3QFbn9/hQwjxCQyKV/mrXJVhzs=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "recallBurstDesc": {
+          "id": "3545817035485184",
+          "en": "xh4AeDCdLFc1jkLOOQ/c+jBBR+6D0XUhJZeE0qxV558=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 43
+        },
+        "autoRecallHeader": {
+          "id": "3546345387765760",
+          "en": "yb5PshbfcNPVBDHjyOfvIC944hQQyx5Rm4A8OBq8YDw=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 13
+        },
+        "autoRecallDesc": {
+          "id": "3546507480838144",
+          "en": "9C6H9JKXq7knlsUUwOm5a2SLaT0Jb5IQwj8unqfZMU8=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 37
+        },
+        "autoRecallSub": {
+          "id": "3547596900970496",
+          "en": "A5v8vZ09tiduv2sbLMu38l/wiUkeUsatFBI+8VzwZso=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 18
+        },
+        "autoShootHeader": {
+          "id": "3548197479165952",
+          "en": "wcFg0QNSSf337qCv1bfntuI2MtbpN3NeK1d5YA0UKew=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "autoShootDesc": {
+          "id": "3548462412378112",
+          "en": "G+/IDip+3mmJcuzHAVAa7+42Z1z4EPZDzepgVKJG3pA=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 39
+        },
+        "autoShootSub": {
+          "id": "3548777161338880",
+          "en": "A5v8vZ09tiduv2sbLMu38l/wiUkeUsatFBI+8VzwZso=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 18
+        },
+        "recallBurstSub": {
+          "id": "3548862288932864",
+          "en": "A5v8vZ09tiduv2sbLMu38l/wiUkeUsatFBI+8VzwZso=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 18
+        },
+        "unlimitedBallsHeader": {
+          "id": "4295038671958016",
+          "en": "kNFxYU1/MA1e4DJR4uDGCrbe4syeBLqmsLaSwmzLxbY=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 20
+        },
+        "unlimitedBallsDesc": {
+          "id": "4295196931436544",
+          "en": "CGXw7XZ96KtUUOhLicbb0dH29O1LUtndaC1snffjr1g=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 34
+        },
+        "purchasedMerge": {
+          "id": "5015766832689152",
+          "en": "A+AsootLzt5RTd7krQCGt/OoLFiEqHgdLQduatCuDlE=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 19
+        },
+        "purchasedTreeUnlocked": {
+          "id": "5016666888384512",
+          "en": "Uxx7KKvydgBMNY1+zG86Jduowt9soL7vqJ+yzXK/ZHg=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "merge": {
+          "id": "8286477969960960",
+          "en": "iFGqp9CMoa5+XWMngDdTLzIiqLdG56vdivP7BtbU+ZM=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        }
+      }
+    },
+    "merge": {
+      "entries": {
+        "merge-q8Z3DobQgd": {
+          "en": "q8Z3DobQgdz8ijVrkWHYx/REh6IKLPOnpRG+cZOLqKE=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 18
+        },
+        "merge-h8EKPzIs-g": {
+          "en": "h8EKPzIs+ghyYxL8VnOQwsHbwKhStqeHHvU0h2eKeEQ=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 16
+        },
+        "merge-1A_F8NV3qU": {
+          "en": "1A/F8NV3qU9+TKDRij03SVSN6eYkBGWrq4ORg4IfHCw=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 19
+        },
+        "merge-9kStL166hP": {
+          "en": "9kStL166hPaPJjyVQPC4rO01z5CqIwV+6dikjzlVsMA=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 15
+        },
+        "merge-LRowuK8Kd6": {
+          "en": "LRowuK8Kd6v01C3Ki0YiKA8ecEJyEDT7u+cwoA1Cr18=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 16
+        },
+        "merge-ISk-amzWND": {
+          "en": "ISk+amzWNDoo49h6j3cL3VwYgvKMg6s8EF7IwfvmAKU=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 25
+        },
+        "merge-vZzkYhgAHD": {
+          "en": "vZzkYhgAHDy8t1Le1xArSsyB5Qomi28J7jWmQoIRDD8=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 19
+        },
+        "merge-rJ2L_Dd5mo": {
+          "en": "rJ2L/Dd5moLJxHk10zxT4kkxZbUGfWm3I//lX9t01hg=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 15
+        },
+        "merge-NhT0HFH9IS": {
+          "en": "NhT0HFH9ISmZbqM0epOsO/ST80BS5VZwyzA4+qr+BlU=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 18
+        },
+        "merge-_1orF_Jnol": {
+          "en": "/1orF/JnolCZ/13r1om66QR90HpTL/UpX07dhkZYLRo=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "merge-zztpLwb6sZ": {
+          "en": "zztpLwb6sZTJXt1FviDReFj1ZUyggXDg5IZkvXJqtA0=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "merge-z-TbqvDZWh": {
+          "en": "z+TbqvDZWhKh8VgjuSHixsqMcx6d6uNd7iyW2Ceqjaw=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 22
+        },
+        "merge-rY5xytvezx": {
+          "en": "rY5xytvezxOCy2rFMqIZ1ZB1o0XggtNHOWV/aZPEShI=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 14
+        },
+        "merge-FhpreXb7RR": {
+          "en": "FhpreXb7RRTT8FRmWhRPbBmjV9Y8pSdJMRoguXYt0dA=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 15
+        },
+        "merge-bd2_m5h1S0": {
+          "en": "bd2/m5h1S0t/PMHrU6K+vdhuiEMOrRE+Vhw+xH6GpUo=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 13
+        },
+        "merge-WPWnGAjp4k": {
+          "en": "WPWnGAjp4kNv2GhioqmsN0ZTFRXGpDUMv3pM2M/eybs=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 14
+        },
+        "merge-IMqqGZlINY": {
+          "en": "IMqqGZlINYw9rGuO46rtDYDNpwldgFvI3ypcdVo1J1I=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 22
+        },
+        "merge-6WarNW2Q_X": {
+          "en": "6WarNW2Q/Xol+RoRWhnWxUssI7YgfEntw0mwj9XC0KA=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 16
+        },
+        "merge-5JRvbrCfWw": {
+          "en": "5JRvbrCfWwCSboavuQhjRPYE32prgZem45VVC7UbhIU=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 15
+        },
+        "merge-jf5frWu83I": {
+          "en": "jf5frWu83I7YuRUbwQsyG1yN8xMtHLVBi+tLucbrMco=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 16
+        },
+        "merge-Jrcx81ADAT": {
+          "en": "Jrcx81ADATQgpNtZpPvPiqSAFSc46JAbsdcFKE9jyng=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 25
+        },
+        "merge-d4aBOIxEWg": {
+          "en": "d4aBOIxEWgLHnArrKSUkEJrnB5U59fZ1S9eNvEgg324=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 19
+        },
+        "merge-o4iqQK-CE6": {
+          "en": "o4iqQK+CE6PIGzukbu4/t40Ut5ZnHZMR1dwdyOU1h1c=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 15
+        },
+        "merge-RENbsyaPK8": {
+          "en": "RENbsyaPK802s/jr+BDsIcqNUFTRrE9IRhfgISTuPvo=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 20
+        },
+        "merge-OBB31Ksp5E": {
+          "en": "OBB31Ksp5EKat7zUpwXB8J8F3gorhnAgaAG0ROckEKk=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 18
+        },
+        "merge-RA91SCvZ1S": {
+          "en": "RA91SCvZ1SRjzhNAwieGNKBZGFvSup3XgJ/DthHeKwE=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 21
+        },
+        "merge-yaJguFtqy7": {
+          "en": "yaJguFtqy7viLjaSXvZL9ppOtzSM9drfdNJTIxAtoHk=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 19
+        },
+        "merge-M_J2aK0CUM": {
+          "en": "M/J2aK0CUM3meXk8/YBdZgMQTSfgLRE+ejQDtncim8U=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 24
+        }
+      }
+    },
+    "scene": {
+      "entries": {
+        "scene-6NJRVGWVaM": {
+          "en": "6NJRVGWVaMzEx1mcYvjincFnjRYqxWBoQfP5vs2EK5o=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 13
+        },
+        "scene-ma9mBv-dbN": {
+          "en": "ma9mBv+dbNUVTU1OnCHjJQhtPpBGd820HTY8ijSA+GI=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "scene-MCAA4mRRMB": {
+          "en": "MCAA4mRRMB4lx27QtLCEmrhXrgAsH+ykn1rdL9nz6to=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 15
+        },
+        "scene-hlHkL71DvV": {
+          "en": "hlHkL71DvVRtO6skVnHwh0bFZjdHHB0xFvirU3ES/po=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 14
+        },
+        "scene-6NyW8MxgKj": {
+          "en": "6NyW8MxgKjFPLQKm+9VaUwYd7hgD5AyI00AGGg/HxD8=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 18
+        },
+        "scene-pAV1S1IEGO": {
+          "en": "pAV1S1IEGOGjjL6Ckez3er/pdeYbQaH8dogM/qwk9N0=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 26
+        },
+        "scene-xZQBdTplK_": {
+          "en": "xZQBdTplK/Y1OTKA7dWRW+g24y96bqYIZsRRob/OnTY=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 16
+        },
+        "scene-X8lwHHUB-9": {
+          "en": "X8lwHHUB+9LS7xwPkHR6Grh2/ttEnSs22fbsNz3k+54=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 37
+        },
+        "scene-cV5sK0TScQ": {
+          "en": "cV5sK0TScQwTlmgEBtA0y+BQQbdCmRmyfCk7UtHOBnM=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 21
+        },
+        "scene-KciBEAJr_H": {
+          "en": "KciBEAJr/HV1i+pA9IrUhFCQ/rNcxUcjxOu+eV1TtFc=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 26
+        },
+        "scene-MVqjfeqLV2": {
+          "en": "MVqjfeqLV2b+dI92U2bEEIPM+berTdw17Boce+ZGdOQ=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 16
+        },
+        "scene-NX7hwAXZiJ": {
+          "en": "NX7hwAXZiJm9lzkGPP+XjWe2hGKvjNiiU865d8cqldM=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "scene-GCTbE7-FtS": {
+          "en": "GCTbE7+FtStsvIbfXobZh6jFCGLaWOESK/FQfuTi7fI=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "scene-BkPck1TbvC": {
+          "en": "BkPck1TbvCKvX+ysBCklojrMBTkD5yxqqdz/AkmiWB0=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 19
+        },
+        "scene-WRpzun_ayf": {
+          "en": "WRpzun/ayfLGXQizPN7OP127fh96SecuV9yrw3HHNOk=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 19
+        },
+        "scene-olP_CcWoZ4": {
+          "en": "olP/CcWoZ44f0ZYrLDKSReE55F+cxs7U5detQsQQj8A=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "scene-KiLw_0CkZz": {
+          "en": "KiLw/0CkZzR4Y8gHXG63cL7ngniAQrUr+uyUUhxwB2w=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 18
+        },
+        "scene-FwkwXJ-pZt": {
+          "en": "FwkwXJ+pZtFPVvDaPDYUu8EK3PU9cvkDQbuW0kr8/KM=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "scene-VVDYqJdJOF": {
+          "en": "VVDYqJdJOFNt7Mv64jRmLsulD7C1CaAbPNnLpJDwDoo=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 14
+        },
+        "scene-qr6nxkwMfZ": {
+          "en": "qr6nxkwMfZiJCRtZ8Koyto/7juW6p+DIH+3DKWs6JeY=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 24
+        },
+        "scene-AFEZ2hX7MJ": {
+          "en": "AFEZ2hX7MJgq2lhaMnmpN5UCKd2Z4dlP3PEnl5j3tZk=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 14
+        },
+        "scene-yQxt8UA048": {
+          "en": "yQxt8UA048FjVNEYjrnDqQtbKsIe/xj0c3fwI04Hriw=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 14
+        },
+        "scene-heItPRPnOT": {
+          "en": "heItPRPnOTQdEMFUPO0TGqbusrf7AEIzg4p5yZe8aCk=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 16
+        },
+        "scene-jx-46pBHjm": {
+          "en": "jx+46pBHjmz9Ar96E0uEblnA+8P0lVsDIHxSTlPjEPU=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 14
+        },
+        "scene-wCl41VnF0J": {
+          "en": "wCl41VnF0JMWRUnXQJvQSzmQTkhajwG4ycQScgFlrL0=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 15
+        },
+        "scene-4WaTpgX1ok": {
+          "en": "4WaTpgX1okovd6JOJz1enxNYuO4Qypdbm3lnYGBbrjE=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 18
+        },
+        "scene-n7sPsG70SV": {
+          "en": "n7sPsG70SV73AjZRgvMVfvDQSPWoylosBioCOoXdBYk=",
+          "left": 0,
+          "right": 0,
+          "breaks": 1,
+          "tags": [],
+          "width_hint": 13
+        },
+        "scene-3rR7iH2CNf": {
+          "en": "3rR7iH2CNf8nhRPKBcButPg12drmGKUUi/t8HUTqfL8=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 72
+        },
+        "scene-gM8ML6rN13": {
+          "en": "gM8ML6rN134Y8xYjOunr1Y+2RfjTZayVCBAyMPX18Hk=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 16
+        },
+        "scene-hLDLyk06aK": {
+          "en": "hLDLyk06aKOjIoXku+FxjNGqSXqVvwmjhEYMe47bAq8=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "scene-DaPuBd_k6c": {
+          "en": "DaPuBd/k6cXiYIMNbzUWglidz4QCTVZOygaz5fI3jr4=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "scene-GsOCpMTThy": {
+          "en": "GsOCpMTThyf1kifPeTAl01+PiSN3ySqST1P7owzxvbE=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "scene-0zgqTw4D-L": {
+          "en": "0zgqTw4D+LFM+ZQkN2iGwjbxUD1LMyE3ZnSE/JbVj8Q=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "scene-6AYXeglRbS": {
+          "en": "6AYXeglRbStG6ojw3drdRKeWXNLfHMqtuUT5wRUYFRk=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "scene-jfNsHr3pPU": {
+          "en": "jfNsHr3pPU9hFwFdWzF0AhcN2SFhDOLrCC8Sxl2Xhgk=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "scene-nshD5o32F0": {
+          "en": "nshD5o32F0VdYT/qzUGOvV1o5UnefFcenF8/VUC+5qs=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "scene-sOI_zndHsn": {
+          "en": "sOI/zndHsn3gdEHnuYZ66jfTjw0OT2zV/TT62kUvoHM=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "scene-8wxW-EBUiF": {
+          "en": "8wxW+EBUiFhd2u/OosfrlaG395YddW+hqRH+bxOgUz8=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 14
+        },
+        "scene-gQmykYNvsQ": {
+          "en": "gQmykYNvsQE+1LBvBLODMNhVa7UUue3JMhHfCBmqZBw=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "scene-vfFDLDJp3T": {
+          "en": "vfFDLDJp3TaGwqr7+4JsvWdstjvi7vUOcskS4BPf/CQ=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        }
+      }
+    },
+    "code": {
+      "entries": {
+        "code-BdqvkRnoC-": {
+          "en": "BdqvkRnoC+xON8Vcq0x1tOyVpxnlbOHyfHwxu4legF0=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "code-CC1hLXYrEG": {
+          "en": "CC1hLXYrEG9OK+53kzEJQ0QjjG5YO/GJrd07+xFpAso=",
+          "left": 1,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "code-jilfMS1-Yt": {
+          "en": "jilfMS1+YtTbCtbWKvAYdiM0qtLGf+NHmgtXEVrGwpI=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "code-BDpxh3TFcr": {
+          "en": "BDpxh3TFcr2KJa2+sb/NXAJWrhHOz5+cP5JdDlK+r4k=",
+          "left": 1,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "code-tVmrKUSpKr": {
+          "en": "tVmrKUSpKryZHQGNP0esQUpdyXWkq0jzTeaQpHQxouA=",
+          "left": 1,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "code-Muuxq8wcYB": {
+          "en": "Muuxq8wcYBzrnE48T6ugyqW4W7mMTx5mEsQPqlKKkck=",
+          "left": 1,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "code-nkyNqclMY4": {
+          "en": "nkyNqclMY49UZEIf4Hlny/okmRAK0YHkJ/McSYlosCI=",
+          "left": 0,
+          "right": 1,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "code-pCguSyKYuQ": {
+          "en": "pCguSyKYuQtW9+6jRtplZoqWhiFEjImaKj6lzxVlXdw=",
+          "left": 1,
+          "right": 1,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        },
+        "code-ay_WnKE6_o": {
+          "en": "ay/WnKE6/oLVN1+4BkMejVeNAzlyxLP/J9rzmkwouW4=",
+          "left": 0,
+          "right": 1,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 15
+        },
+        "code-uX4Ny_IsRX": {
+          "en": "uX4Ny/IsRXLkLiZXGdrsepJ/AvuHzfXjXj9VfZmcJZ0=",
+          "left": 0,
+          "right": 0,
+          "breaks": 0,
+          "tags": [],
+          "empty": true,
+          "width_hint": 12
+        },
+        "code-9fJcV2nmEH": {
+          "en": "9fJcV2nmEH0s7H3shyZVmamvNxVvMK3Zbiptqi1KRlg=",
+          "left": 0,
+          "right": 1,
+          "breaks": 0,
+          "tags": [],
+          "width_hint": 12
+        }
+      }
+    }
+  },
+  "tokens": [
+    "9fJcV2nmEH0s7H3shyZVmamvNxVvMK3Zbiptqi1KRlg=",
+    "BDpxh3TFcr2KJa2+sb/NXAJWrhHOz5+cP5JdDlK+r4k=",
+    "BdqvkRnoC+xON8Vcq0x1tOyVpxnlbOHyfHwxu4legF0=",
+    "CC1hLXYrEG9OK+53kzEJQ0QjjG5YO/GJrd07+xFpAso=",
+    "KPkEQTilS5XxmLRQsrAq9Dkh8NUEUIhYdWU+ZEMRXzU=",
+    "MVqjfeqLV2b+dI92U2bEEIPM+berTdw17Boce+ZGdOQ=",
+    "MfvvFiWU3gG6sM1SXFH3Tee8sVBjAp+hpUss9ZRMgNg=",
+    "ay/WnKE6/oLVN1+4BkMejVeNAzlyxLP/J9rzmkwouW4=",
+    "jilfMS1+YtTbCtbWKvAYdiM0qtLGf+NHmgtXEVrGwpI=",
+    "nkyNqclMY49UZEIf4Hlny/okmRAK0YHkJ/McSYlosCI=",
+    "pCguSyKYuQtW9+6jRtplZoqWhiFEjImaKj6lzxVlXdw=",
+    "s6A2x0yoGEUfA8DzWDLXSoTzg04/DSn9Yeh4BtGjCW0=",
+    "tVmrKUSpKryZHQGNP0esQUpdyXWkq0jzTeaQpHQxouA=",
+    "uX4Ny/IsRXLkLiZXGdrsepJ/AvuHzfXjXj9VfZmcJZ0="
+  ]
+}

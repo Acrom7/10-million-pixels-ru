@@ -1,0 +1,33 @@
+key	en	ru
+silverPointsAvailable	Silver points available	Серебряные очки
+abilityMergeHeader	Ability Merge	Слияние умений
+abilityMergeDesc	Merge a ball with another ball's ability	Дайте шару умение другого шара
+newBallHeader	New Ball	Новый шар
+mergeBallSub	Merge Ball	Слияние шаров
+mergeBallDesc	Create a new ball by merging two existing balls	Объедините два шара в один новый
+silverPiercingHeader	Silver Piercing	Серебряный пробой
+silverPiercingDesc	The Silver Ball can pierce tiles	Серебряный шар пробивает пиксели
+piercingHitsHeader	Piercing Hits	Число пробитий
+firstGoldenHeader	Golden Branch	Золотая ветка
+firstGoldenDesc	Unlocks Golden upgrades	Открывает золотые улучшения
+firstGoldenReq	Find the Golden Pixel to unlock	Найдите золотой пиксель
+goldenCursorHeader	Follow Cursor	За курсором
+goldenCursorDesc	Golden Balls follow the cursor	Золотые шары следуют за курсором
+goldenBallGravityHeader	Golden Ball Gravity	Притяжение
+goldenBallGravityDesc	Balls gravitate toward Golden Balls	Золотые шары притягивают другие
+goldenSizeHeader	Golden Ball Size	Размер золотого шара
+goldenBallHitsHeader	Golden Ball Hits	Удары золотого шара
+recallBurstHeader	Recalled Balls Burst	Залп
+recallBurstDesc	Shoot all recalled balls at once	Запуск всех возвращённых шаров разом
+autoRecallHeader	Auto Recall	Автовозврат
+autoRecallDesc	Recall balls automatically	Шары возвращаются автоматически
+autoRecallSub	Can be toggled on/off	Можно отключить
+autoShootHeader	Auto Recall Rifle	Автоогонь
+autoShootDesc	Recall and shoot balls repeatedly by aiming	Возврат и запуск при прицеливании
+autoShootSub	Can be toggled on/off	Можно отключить
+recallBurstSub	Can be toggled on/off	Можно отключить
+unlimitedBallsHeader	Unlimited Golden Balls	Бесконечный запас
+unlimitedBallsDesc	Golden Balls never run out	Золотые шары не заканчиваются
+purchasedMerge	Merged an ability	Умение добавлено
+purchasedTreeUnlocked	Unlocked	Открыто
+merge	Merge	Слить

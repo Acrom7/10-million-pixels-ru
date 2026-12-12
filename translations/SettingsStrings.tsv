@@ -1,0 +1,24 @@
+key	en	ru
+settingsTitle	Settings	Настройки
+masterVolume	Master Volume	Общая громкость
+effectsVolume	Effects Volume	Эффекты
+musicVolume	Music Volume	Музыка
+uiVolume	UI Volume	Интерфейс
+streamerSafe	The music is 100% streamer safe!	Музыку можно включать на стримах!
+resolution	Resolution	Разрешение
+displayMode	Display Mode	Режим экрана
+fpsLimit	FPS Limit	Лимит FPS
+vsync	V Sync	Верт. синхр.
+resetProgress	Reset all progress	Сбросить прогресс
+areYouSure	Are you sure?	Вы уверены?
+resetDescription	This resets the game's progress and can't be undone	Весь прогресс будет потерян. Отменить сброс нельзя.
+resetConfirm	Confirm reset	Сбросить
+back	Back	Назад
+recommended	Recommended	Рекомендуется
+buildVersion	version	версия
+unlimited	Unlimited	Без лимита
+on	On	Вкл.
+off	Off	Выкл.
+fullscreen	Fullscreen	Во весь экран
+windowed	Windowed	В окне
+language	Language	Язык

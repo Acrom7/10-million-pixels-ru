@@ -1,0 +1,18 @@
+key	en	ru
+goldenBall	Golden Ball	Золотой шар
+balls	Balls:	Шары:
+goldenBallDesc	Fragile. Gravitates toward the Golden Pixel. Gravity gets stronger the closer it is.	Хрупкий. Чем ближе золотой пиксель, тем сильнее он притягивает шар.
+youFound	You found\nthe Golden Pixel	Вы нашли\nзолотой пиксель
+butThereAreLeft	But there are still {0} pixels left...	Осталось пикселей: {0}...
+pixelsLeft	Pixels left:	Осталось пикселей:
+keepMining	Keep mining	Продолжить
+silverBall	Silver Ball	Серебряный шар
+silverBallDesc	Used to locate Silver Pixels	Помогает искать серебряные пиксели
+silverFound	Pixels found:	Найдено:
+silverPixelCollected	Silver Pixel Collected	Вы нашли\nсеребряный пиксель
+plusGoldenBall	+1 Golden Ball	+1 золотой шар
+plusSilverPoint	+1 Silver point	+1 серебряное очко
+plusGoldenPoint	+1 Golden Point	+1 золотое очко
+foundAt	Found at	Время находки
+pixelsMined	Pixels mined	Разбито пикселей
+pixelsLeftCollectionScreen	Pixels left	Осталось

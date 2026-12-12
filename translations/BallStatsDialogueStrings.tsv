@@ -1,0 +1,24 @@
+key	en	ru
+piercingBall	Piercing Ball	Пробивной шар
+poisonBall	Poison Ball	Ядовитый шар
+directionalBall	Directional Ball	Осевой шар
+speedBall	Speed Ball	Скоростной шар
+lightningBall	Lightning Ball	Шар-молния
+smashBall	Smash Ball	Ударный шар
+gravityBall	Gravity Ball	Гравитационный шар
+cost	cost:	<size=95%>Цена:</size>
+free	free	Бесплатно
+damage	Damage:	Урон:
+speed	Speed:	Скорость:
+piercingDamage	Piercing Damage:	Урон пробоя:
+ballRecall	Ball Recall	Возврат
+rightClick	(Right Click)	(ПКМ)
+ballsAvailable	Balls available:	В запасе:
+cooldown	Cooldown:	Откат:
+poisonDamage	Poison Damage:	Урон яда:
+poisonRate	Poison Rate:	Частота яда:
+poisonSpread	Poison Spread:	Заражение:
+lightningRate	Lightning Rate:	Частота молний:
+hitSpread	Hit Spread:	Доп. цели:
+spreadDamage	Spread Damage:	Урон по соседям:
+bumperBall	Bumper Ball	Шар-усилитель
